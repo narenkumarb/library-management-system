@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Library Management System
 
 This is a Library Management System project.
@@ -16,3 +17,6 @@ This is a Library Management System project.
 1. Run database.sql in MySQL
 2. Start Spring Boot backend
 3. Open FRONTEND.html in browser
+=======
+# Banking-Management-System
+>>>>>>> ab7ed5a9dc93c5a136d25810bf1ae68833de5350
