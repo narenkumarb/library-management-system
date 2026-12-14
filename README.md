@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Library Management System
 
 This is a Library Management System project.
@@ -20,3 +21,6 @@ This is a Library Management System project.
 =======
 # Banking-Management-System
 >>>>>>> ab7ed5a9dc93c5a136d25810bf1ae68833de5350
+=======
+# library-management-system
+>>>>>>> origin/main
